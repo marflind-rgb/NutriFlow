@@ -1,0 +1,262 @@
+{
+  "placeholderImages": [
+    {
+      "id": "formula-1",
+      "description": "Standard polymeric formula",
+      "imageUrl": "https://images.unsplash.com/photo-1700893417216-47933d90bde8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9kdWN0JTIwYm90dGxlfGVufDB8fHx8MTc2MzY0OTk1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product bottle"
+    },
+    {
+      "id": "formula-2",
+      "description": "High protein formula",
+      "imageUrl": "https://images.unsplash.com/photo-1665757516783-36558f7ab5d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxudXRyaXRpb24lMjBwcm9kdWN0fGVufDB8fHx8MTc2MzY4NTIyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nutrition product"
+    },
+    {
+      "id": "formula-3",
+      "description": "Diabetic specific formula",
+      "imageUrl": "https://images.unsplash.com/photo-1763142842705-78621f9c0414?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWVkaWNhbCUyMHN1cHBseXxlbnwwfHx8fDE3NjM2ODUyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical supply"
+    },
+    {
+      "id": "formula-4",
+      "description": "Renal specific formula",
+      "imageUrl": "https://images.unsplash.com/photo-1664216294580-079bc527ae49?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwcm9kdWN0JTIwcGFja2FnZXxlbnwwfHx8fDE3NjM2NjE3NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product package"
+    },
+    {
+      "id": "formula-5",
+      "description": "Elemental formula",
+      "imageUrl": "https://images.unsplash.com/photo-1664956617358-c7c008acc144?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoZWFsdGglMjBzdXBwbGVtZW50fGVufDB8fHx8MTc2MzY4NTIyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health supplement"
+    },
+    {
+      "id": "formula-6",
+      "description": "Pediatric formula",
+      "imageUrl": "https://images.unsplash.com/photo-1542386247-eb6355c537c1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYWJ5JTIwZm9ybXVsYXxlbnwwfHx8fDE3NjM2ODUyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "baby formula"
+    },
+    {
+      "id": "formula-7",
+      "description": "Fiber-containing formula",
+      "imageUrl": "https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9kdWN0JTIwc2hvdHxlbnwwfHx8fDE3NjM2NDQ3NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product shot"
+    },
+    {
+      "id": "formula-8",
+      "description": "Immune-modulating formula",
+      "imageUrl": "https://images.unsplash.com/photo-1763070282928-fe1135165d6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaGFybWFjZXV0aWNhbCUyMHByb2R1Y3R8ZW58MHx8fHwxNzYzNjg1MjIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pharmaceutical product"
+    },
+    {
+      "id": "formula-9",
+      "description": "High-calorie formula",
+      "imageUrl": "https://images.unsplash.com/photo-1759324399454-ed8b51b182ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxudXRyaXRpb24lMjBkcmlua3xlbnwwfHx8fDE3NjM2ODUyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nutrition drink"
+    },
+    {
+      "id": "formula-10",
+      "description": "Low-protein formula",
+      "imageUrl": "https://images.unsplash.com/photo-1649073586152-fe7f4accce68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtZWRpY2FsJTIwZm9vZHxlbnwwfHx8fDE3NjM2ODUyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical food"
+    },
+    {
+      "id": "formula-11",
+      "description": "Standard formula, 1.2 kcal/ml",
+      "imageUrl": "https://images.unsplash.com/photo-1702321807264-1f94d4322dae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwcm9kdWN0JTIwYm90dGxlfGVufDB8fHx8MTc2MzY0OTk1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product bottle"
+    },
+    {
+      "id": "formula-12",
+      "description": "Pulmonary formula",
+      "imageUrl": "https://images.unsplash.com/photo-1632689199201-bf222b1ee40f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzcGVjaWFsaXplZCUyMG51dHJpdGlvbnxlbnwwfHx8fDE3NjM2ODUyMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "specialized nutrition"
+    },
+    {
+      "id": "formula-16",
+      "description": "Fresubin Protein Energy Drink",
+      "imageUrl": "https://www.nutricionemocional.es/sites/default/files/fresubin_protein_energy_vainilla.png",
+      "imageHint": "energy drink"
+    },
+    {
+      "id": "formula-17",
+      "description": "Diben DRINK",
+      "imageUrl": "https://nutricionemocional.es/sites/default/files/styles/478x557/public/diben_vainilla.png?itok=s0DCmPds",
+      "imageHint": "nutrition drink"
+    },
+    {
+      "id": "formula-18",
+      "description": "Supportan DRINK",
+      "imageUrl": "https://www.nutricionemocional.es/sites/default/files/styles/478x557/public/supportan.png?itok=4Hmoz_SO",
+      "imageHint": "nutrition drink"
+    },
+    {
+      "id": "formula-19",
+      "description": "Fresubin 2 KCAL DRINK",
+      "imageUrl": "http://nutricionemocional.es/sites/default/files/2kcal_neutro.png",
+      "imageHint": "nutrition drink"
+    },
+    {
+      "id": "formula-20",
+      "description": "Fresubin Renal",
+      "imageUrl": "https://nutricionemocional.es/sites/default/files/styles/478x557/public/fresubin_renal_0.png?itok=wy-o977_",
+      "imageHint": "renal nutrition"
+    },
+    {
+      "id": "formula-21",
+      "description": "Ensure Clinical",
+      "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_877009-MEC85037739083_052025-O.webp",
+      "imageHint": "clinical nutrition"
+    },
+    {
+      "id": "formula-22",
+      "description": "DIBEN POWDER",
+      "imageUrl": "https://farmaciaelcisne.com/wp-content/uploads/2023/10/0000135871-1.png",
+      "imageHint": "nutrition powder"
+    },
+    {
+      "id": "formula-26",
+      "description": "Abintra",
+      "imageUrl": "https://enterex.com/ecu/wp-content/uploads/sites/10/2022/03/abintra-ecu.png",
+      "imageHint": "nutrition powder"
+    },
+    {
+      "id": "formula-28",
+      "description": "GLUTAPAK®-10",
+      "imageUrl": "https://enterex.com/ecu/wp-content/uploads/sites/10/2022/03/glutapak-10-ecu.png",
+      "imageHint": "glutamine powder"
+    },
+    {
+      "id": "formula-29",
+      "description": "Nepro® AP",
+      "imageUrl": "https://farmaenlace.vtexassets.com/arquivos/ids/175077/0000137358-NEPRO-AP-18-kcal_ml-220-ml.jpg?v=638514781659870000",
+      "imageHint": "renal nutrition"
+    },
+    {
+      "id": "formula-30",
+      "description": "Nepro® BP",
+      "imageUrl": "https://farmaenlace.vtexassets.com/arquivos/ids/175336/0000137393-1.png?v=638526179598200000",
+      "imageHint": "renal nutrition"
+    },
+    {
+      "id": "formula-31",
+      "description": "Pulmocare®",
+      "imageUrl": "https://www.pharmacys.com.ec/wcsstore/DF_CatalogAsset/images/catalog/producto/fullimage/107931P-1.jpg",
+      "imageHint": "pulmonary nutrition"
+    },
+    {
+      "id": "formula-32",
+      "description": "Ensure ® Advance",
+      "imageUrl": "https://www.pharmacys.com.ec/wcsstore/DF_CatalogAsset/images/catalog/producto/fullimage/109554P-1.jpg",
+      "imageHint": "nutrition supplement"
+    },
+    {
+      "id": "formula-33",
+      "description": "Glucerna®",
+      "imageUrl": "https://farmaenlace.vtexassets.com/arquivos/ids/175035-1200-auto?v=638513156353530000&width=1200&height=auto&aspect=true",
+      "imageHint": "nutrition supplement"
+    },
+    {
+      "id": "formula-34",
+      "description": "Prosoy®",
+      "imageUrl": "https://nutrionline.ec/wp-content/uploads/2023/08/Prosoy-natural-250g-1.png",
+      "imageHint": "protein powder"
+    },
+    {
+      "id": "formula-35",
+      "description": "TESIA MCT",
+      "imageUrl": "https://tesia.com.ec/wp-content/uploads/2024/05/MCT.png",
+      "imageHint": "MCT oil"
+    },
+    {
+      "id": "formula-36",
+      "description": "Carbomod®",
+      "imageUrl": "https://tesia.com.ec/wp-content/uploads/2024/05/CARBOMOD.png",
+      "imageHint": "carbohydrate powder"
+    },
+    {
+      "id": "formula-37",
+      "description": "INMUNEX® PLUS",
+      "imageUrl": "https://enterex.com/ecu/wp-content/uploads/sites/10/2022/03/inmunex-plus-latam.png",
+      "imageHint": "immune nutrition"
+    },
+    {
+      "id": "formula-38",
+      "description": "Enterex® Hepatic",
+      "imageUrl": "https://enterex.com/sur/wp-content/uploads/sites/13/2022/03/hepatic-latam.png",
+      "imageHint": "hepatic nutrition"
+    },
+    {
+      "id": "formula-39",
+      "description": "VITAL® 1.5 KCAL",
+      "imageUrl": "https://health-nutrition.gr/content/uploads/2017/12/vital-1.5kcal-200ml.jpg",
+      "imageHint": "semi-elemental nutrition"
+    },
+    {
+      "id": "formula-40",
+      "description": "Diben®",
+      "imageUrl": "https://www.fresenius-kabi.com/content/fresenius-kabi/za/en/products/enteral-nutrition/tube-feeds-specialised/diben/_jcr_content/root/container/productdetails/imagetextblock.coreimg.png/1736403941320/diben.png",
+      "imageHint": "tube feeding"
+    },
+    {
+      "id": "formula-41",
+      "description": "Survimed® OPD Drink",
+      "imageUrl": "https://nutricionemocional.es/sites/default/files/styles/478x557/public/survim_opd.png?itok=K-JKEivW",
+      "imageHint": "oligomeric drink"
+    },
+    {
+      "id": "formula-42",
+      "description": "Fresubin® HP Energy",
+      "imageUrl": "https://www.fresenius-kabi.com/content/fresenius-kabi/gb/en/healthcare-professional-area/clinical-nutrition/enteral-nutrition/fresubin-tube-feeds/fresubin-hp-energy/_jcr_content/root/container/productdetails/imagetextblock.coreimg.png/1720790777064/fresubin-hp-energy.png",
+      "imageHint": "tube feeding bag"
+    },
+    {
+      "id": "formula-43",
+      "description": "ENbrace® Energy HP",
+      "imageUrl": "https://rubifarm.com.ar/wp-content/uploads/2023/04/ENERGY-HP-NEUTRAL.jpg",
+      "imageHint": "tube feeding bag"
+    },
+    {
+      "id": "formula-44",
+      "description": "Survimed® OPD",
+      "imageUrl": "https://www.fresenius-kabi.com/content/fresenius-kabi/pe/es/productos/nutricion-enteral/formulas-enterales-por-sonda/survimed--opd/_jcr_content/root/container/productdetails/imagetextblock.coreimg.png/1733271716653/survimed-opd.png",
+      "imageHint": "tube feeding bag"
+    },
+    {
+      "id": "formula-45",
+      "description": "ENbrace® Standar",
+      "imageUrl": "https://rubifarm.com.ar/wp-content/uploads/2023/04/STANDARD-NEUTRAL.jpg",
+      "imageHint": "tube feeding bag"
+    },
+    {
+      "id": "formula-46",
+      "description": "ENbrace® D",
+      "imageUrl": "https://farmasolucionbotica.com/wp-content/uploads/2024/11/enbrace-D-1-scaled.png",
+      "imageHint": "tube feeding bag"
+    },
+    {
+      "id": "formula-47",
+      "description": "Enterex® IMX",
+      "imageUrl": "https://enterex.com/mx/wp-content/uploads/sites/9/2022/03/faee-e-imx-mex.png",
+      "imageHint": "immune nutrition powder"
+    },
+    {
+      "id": "guideline-espen",
+      "description": "ESPEN society logo",
+      "imageUrl": "https://images.unsplash.com/photo-1621440318357-3e3c94221a1c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtZWRpY2FsJTIwbG9nb3xlbnwwfHx8fDE3NjM2MTY0ODF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical logo"
+    },
+    {
+      "id": "guideline-aspen",
+      "description": "ASPEN society logo",
+      "imageUrl": "https://images.unsplash.com/photo-1584463699043-740c40f783d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoZWFsdGglMjBvcmdhbml6YXRpb258ZW58MHx8fHwxNzYzNjg1MjIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "health organization"
+    },
+    {
+      "id": "guideline-felanpe",
+      "description": "FELANPE society logo",
+      "imageUrl": "https://images.unsplash.com/photo-1684160244466-b89ef03b7638?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxudXRyaXRpb24lMjBzb2NpZXR5fGVufDB8fHx8MTc2MzY4NTIyMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nutrition society"
+    }
+  ]
+}
